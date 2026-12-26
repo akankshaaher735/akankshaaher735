@@ -38,6 +38,22 @@ My projects combine data analysis, business intelligence, machine learning, NLP,
 | [Super Store Sales Analytics](https://github.com/akankshaaher735/Super-Store-Data-Analysis-Power-BI) | Sales, profit, discounts, product categories and regional performance. | Power BI · DAX · Power Query |
 | [HR Analytics Dashboard](https://github.com/akankshaaher735/HR-Analytics-Dashboard-Excel) | Employee attrition, job satisfaction, income and workforce trends. | Excel · Pivot Tables · Slicers |
 
+<details>
+<summary>Explore more machine learning projects</summary>
+
+| Project | Algorithm |
+|---|---|
+| [Aurora Estate — House Price Prediction](https://github.com/akankshaaher735/linearproject) | Linear Regression |
+| [Car Price Predictor](https://github.com/akankshaaher735/annregmodel_project) | ANN Regression |
+| [ProfileIQ — Laptop Ownership Prediction](https://github.com/akankshaaher735/svmproject) | SVM |
+| [Verdant AI — Student Well-being Prediction](https://github.com/akankshaaher735/logisticproject) | Logistic Regression |
+| [Perceptra AI — Placement Prediction](https://github.com/akankshaaher735/perceptron) | Perceptron |
+| [Lendora AI — Loan Approval Prototype](https://github.com/akankshaaher735/decisiontree) | Decision Tree project |
+| [Violet Pulse — Heart Disease Classification Demo](https://github.com/akankshaaher735/knnalgorithms_Deploy) | KNN |
+| [DiaNova — Diabetes Classification Demo](https://github.com/akankshaaher735/annmodel_project) | ANN |
+
+</details>
+
 ## Live Application Demos
 
 - [SpamShield AI — SMS spam detection](https://rnnmodel-project.onrender.com/)
